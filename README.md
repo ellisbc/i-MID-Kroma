@@ -42,7 +42,7 @@ Any Honda or Acura equipped with an upper colour **i-MID** (or compatible Displa
 4. Navigate to **Customize Settings → Display Setup → Import Wallpaper** (or **Settings → Clock/Wallpaper**) and save the image to an open slot.
 5. Select the wallpaper, then press the steering-wheel **i (INFO)** button to cycle through display screens until the wallpaper screen is active.
 
-## Credits & Development
+## AI Usage
 
 Developed with the assistance of **Gemini**.
 
