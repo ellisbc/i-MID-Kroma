@@ -1,6 +1,6 @@
-# Honda i-MID Wallpaper Formatter
+# i-MID Kroma
 
-A lightweight, 100% client-side web tool that resizes, crops, and compresses images so they import cleanly onto the **i-MID** (intelligent Multi-Information Display) screen found in 9th-generation (**Mk9**) Honda Civics and other early-to-mid 2010s Honda & Acura vehicles.
+A lightweight, 100% client-side web tool that resizes, crops, and compresses images so they import cleanly onto the **i-MID** screen found in 9th-generation (**Mk9**) Honda Civics and other early-to-mid 2010s Honda & Acura vehicles.
 
 ## Compatible Vehicles
 
@@ -34,16 +34,6 @@ Any Honda or Acura equipped with an upper colour **i-MID** (or compatible Displa
 - **100% Private & Zero Dependencies**
   - Runs completely locally in the browser using native HTML5 Canvas — images are never uploaded to a server
 
-## Usage
-
-### Run Locally
-Simply open `index.html` in any modern desktop or mobile web browser.
-
-### Host on GitHub Pages
-1. Push this repository to GitHub (Public repository for free GitHub Pages hosting).
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch** → select `main` and `/ (root)` → click **Save**.
-
 ## Importing onto the i-MID via USB
 
 1. Format a USB flash drive as **FAT32** (*NTFS and exFAT are not supported by the head unit*).
@@ -54,7 +44,7 @@ Simply open `index.html` in any modern desktop or mobile web browser.
 
 ## Credits & Development
 
-Developed with the assistance of **Gemini 4 Carbon**.
+Developed with the assistance of **Gemini**.
 
 ## License
 
