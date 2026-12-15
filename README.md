@@ -1,6 +1,6 @@
 # i-MID Kroma
 
-A lightweight, 100% client-side web tool that resizes, crops, and compresses images so they import cleanly onto the **i-MID** screen found in 9th-generation (**Mk9**) Honda Civics and other early-to-mid 2010s Honda & Acura vehicles.
+A lightweight, 100% client-side web tool that resizes, crops, and compresses images so they import cleanly onto the **i-MID** screen found in some Honda vehicles. 
 
 ## Compatible Vehicles
 
@@ -30,7 +30,7 @@ Any Honda or Acura equipped with an upper colour **i-MID** (or compatible Displa
   - Automatically tunes JPEG quality if needed to stay under your target file size (well below Honda's strict **2 MB** cap)
 - **Interactive Framing & HUD Preview**
   - Choose between **Fill & Crop** (with interactive drag-to-pan & zoom), **Fit + Blur Bars**, **Fit + Black Bars**, or **Stretch**
-  - Toggleable **HUD / Clock Guide** to check how the i-MID status bar and clock sit over your photo (never baked into the exported image)
+  - Toggle able **HUD / Clock Guide** to check how the i-MID status bar and clock sit over your photo (never baked into the exported image)
 - **100% Private & Zero Dependencies**
   - Runs completely locally in the browser using native HTML5 Canvas — images are never uploaded to a server
 
